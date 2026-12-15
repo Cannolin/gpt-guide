@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cannolin.github.io/gpt-guide/sitemap.xml
