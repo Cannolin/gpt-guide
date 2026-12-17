@@ -120,7 +120,7 @@ a:hover {
 .hero {
   background: linear-gradient(135deg, var(--bg-hero) 0%, var(--bg-hero-2) 100%);
   color: #ffffff;
-  padding: 52px 0 48px;
+  padding: 48px 0 44px;
   border-bottom: 4px solid var(--accent);
 }
 
@@ -130,21 +130,21 @@ a:hover {
   font-weight: 600;
   color: #7ee2b8;
   letter-spacing: 0.5px;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .hero h1 {
   margin: 0 0 14px;
-  font-size: clamp(26px, 4vw, 38px);
-  line-height: 1.25;
+  font-size: clamp(25px, 3.8vw, 36px);
+  line-height: 1.28;
   font-weight: 700;
 }
 
 .hero-desc {
-  margin: 0 0 26px;
-  max-width: 680px;
-  color: #c8deda;
-  font-size: 16px;
+  margin: 0 0 24px;
+  max-width: 720px;
+  color: #d2e6e2;
+  font-size: 15.5px;
 }
 
 .hero-actions {
@@ -162,7 +162,7 @@ a:hover {
   border-radius: 10px;
   font-size: 15px;
   font-weight: 600;
-  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
   cursor: pointer;
 }
 
@@ -191,9 +191,45 @@ a:hover {
   background: rgba(255, 255, 255, 0.15);
 }
 
+/* Quick anchor bar */
+.toc-bar {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 0;
+}
+
+.toc-inner {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  font-size: 13.5px;
+}
+
+.toc-label {
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.toc-inner a {
+  color: var(--ink);
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--bg-page);
+  border: 1px solid var(--border);
+  font-weight: 500;
+}
+
+.toc-inner a:hover {
+  background: var(--accent-soft);
+  border-color: var(--notice-border);
+  color: var(--accent-hover);
+  text-decoration: none;
+}
+
 /* Main sections */
 main {
-  padding: 36px 0 56px;
+  padding: 30px 0 56px;
 }
 
 .section {
@@ -283,6 +319,44 @@ main {
   font-weight: 600;
   margin-right: 4px;
   font-variant-numeric: tabular-nums;
+}
+
+/* Cards & Steps */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.info-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  background: #fcfdfd;
+}
+
+.info-card .step-num {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 2px 8px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.info-card h4 {
+  margin: 0 0 6px;
+  font-size: 15.5px;
+  color: var(--ink);
+}
+
+.info-card p {
+  margin: 0;
+  font-size: 13.8px;
+  color: var(--ink-muted);
 }
 
 /* Notice & Portal Card */
@@ -466,7 +540,7 @@ tbody tr:last-child td {
   flex-wrap: wrap;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 760px) {
   .hero {
     padding: 36px 0 34px;
   }
@@ -475,7 +549,8 @@ tbody tr:last-child td {
     padding: 20px 16px;
   }
 
-  .price-grid {
+  .price-grid,
+  .card-grid {
     grid-template-columns: 1fr;
   }
 
